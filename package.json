@@ -1,0 +1,10 @@
+{
+  "name": "ai-tool-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "dotenv": "^16.4.5"
+  }
+}
